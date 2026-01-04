@@ -1,0 +1,66 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.2"/>
+    </filter>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" /> <!-- Output -->
+      <stop offset="100%" style="stop-color:#EE5253;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FECA57;stop-opacity:1" /> <!-- Hands -->
+      <stop offset="100%" style="stop-color:#FF9F43;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#48DBFB;stop-opacity:1" /> <!-- Brain -->
+      <stop offset="100%" style="stop-color:#0ABDE3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1DD1A1;stop-opacity:1" /> <!-- Engine -->
+      <stop offset="100%" style="stop-color:#10AC84;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#576574;stop-opacity:1" /> <!-- Mindset -->
+      <stop offset="100%" style="stop-color:#222f3e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="300" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">The Edupreneur Tech Stack</text>
+
+  <!-- Layer 5: Output -->
+  <g transform="translate(100, 90)" filter="url(#shadow)">
+    <path d="M0 20 L400 0 L400 60 L0 80 Z" fill="url(#grad1)" />
+    <text x="200" y="55" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">5. Output (Product)</text>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Publishing, Course, Book</text>
+  </g>
+
+  <!-- Layer 4: Hands -->
+  <g transform="translate(100, 160)" filter="url(#shadow)">
+    <path d="M0 20 L400 0 L400 60 L0 80 Z" fill="url(#grad2)" />
+    <text x="200" y="55" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">4. Hands (Extension)</text>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Vibe Coding, Agents, Tools</text>
+  </g>
+
+  <!-- Layer 3: Brain -->
+  <g transform="translate(100, 230)" filter="url(#shadow)">
+    <path d="M0 20 L400 0 L400 60 L0 80 Z" fill="url(#grad3)" />
+    <text x="200" y="55" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">3. Brain (Intelligence)</text>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">RAG, AI Model, Context</text>
+  </g>
+
+  <!-- Layer 2: Engine -->
+  <g transform="translate(100, 300)" filter="url(#shadow)">
+    <path d="M0 20 L400 0 L400 60 L0 80 Z" fill="url(#grad4)" />
+    <text x="200" y="55" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">2. Engine (System)</text>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Obsidian, GitHub, Network</text>
+  </g>
+
+  <!-- Layer 1: Mindset -->
+  <g transform="translate(100, 370)" filter="url(#shadow)">
+    <path d="M0 20 L400 0 L400 60 L0 80 Z" fill="url(#grad5)" />
+    <text x="200" y="55" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">1. Mindset (Foundation)</text>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Context Engineering, ZCPM</text>
+  </g>
+
+</svg>
